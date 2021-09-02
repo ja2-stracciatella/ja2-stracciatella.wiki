@@ -7,7 +7,7 @@ This describes the various version numbers, and a change history reconstructed f
 | 5.00 | 15 - 25 | Vanilla JA2  | type-subindex changed to UINT16 |
 |      | 26      | JA2 Wildfire | Wildfire items |
 |      | 27      | JA "2.5" UB  | Added MAP_RADARMAP_SAVED |
-| 6.00 |         | Russian JA2  | Extra 148 bytes of nknown data |
+| 6.00 |         | Russian JA2  | Extra 148 bytes of unknown data |
 | 7.00 |         | JA2 1.13     | Map dimensions (WORLD_COL/WORLD_ROW) in map file |
 |      | 28      | JA2 1.13     | included weapon overheated and tripwire feature |
 |      | 29      | JA2 1.13     | increased range of room numbers to full UINT16 by DBrot |
