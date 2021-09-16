@@ -9,3 +9,10 @@ If you don't own a JA2 that is already shipped to the latest official version, t
 The operating system intercepts this combination and it doesn't reach the program. This behaviour can be changed on Linux, but not on Mac OS X unfortunately.
 
 On Ubuntu 10.04 go to System -> Preferences -> Windows and select Movement Key = Super (or "Windows logo").
+
+## I want to change the config file, say `game.json`. Where should I put them?
+
+You can put the edited files in `~/.ja2/data` (on Mac and Linux) or `Documents\JA2\data` (on Windows).
+
+Stracciatella uses a Virtual File System (VFS), so you can put the files on any of the recognized locations and they will override the defaults. Note that if you have also enabled mods, the contents in the mods will take precedence.
+
