@@ -10,7 +10,7 @@ You can override JA2 data files (e.g. STI or EDT files) placing your own in the 
 
 The resource files can be in extracted form (Maps/A9.dat), or in SLF archives. When the game looks for a particular resource file, it will first look through the enabled mod directories, and then the base game data directory.
 
-### JSON externalized table data
+### Externalized JSON table data
 
 For details, look at the [externalized](https://github.com/ja2-stracciatella/ja2-stracciatella/tree/master/assets/externalized) directory. You might want a good JSON editor that can highlight syntax and errors.
 
