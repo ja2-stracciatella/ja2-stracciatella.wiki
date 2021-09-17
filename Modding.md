@@ -6,7 +6,7 @@ This is a short guide on how to mod ja2-stracciatella and should serve as a refe
 
 ### JA2 data resources
 
-You can override JA2 data files (e.g. STI or EDT files) by placing your own in the mod directory.
+You can substitute JA2 data files (e.g. STI or EDT files) by placing your own in the mod directory.
 
 The resource files can be in extracted form (e.g. `maps/A9.dat`, letter casing does not matter), or in SLF archives. When the game looks for a particular resource file, it will first look through the enabled mod directories, and then the base game data directory.
 
