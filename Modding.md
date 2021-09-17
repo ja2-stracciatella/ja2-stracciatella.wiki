@@ -4,6 +4,27 @@ This is a short guide on how to mod ja2-stracciatella and should serve as a refe
 
 ## What can be modded
 
-- Weapons
- - Ammo Types
- - 
+### JA2 data resources
+
+You can override JA2 data files (e.g. STI or EDT files) placing your own in the mod directory.
+
+The resource files can be in extracted form (Maps/A9.dat), or in SLF archives. When the game looks for a particular resource file, it will first look through the enabled mod directories, and then the base game data directory.
+
+### JSON externalized table data
+
+For details, look at the [externalized](https://github.com/ja2-stracciatella/ja2-stracciatella/tree/master/assets/externalized) directory. You might want a good JSON editor that can highlight syntax and errors.
+
+- Items, weapons and magazine (you can re-use and re-purpose the item slots, but not adding new slots)
+- Strategic map (movement cost, towns)
+- Strategic AI (garrison and patrol)
+- I.M.P. policy (levels, items, etc)
+- M.E.R.C. listing
+- Dealers and their inventories
+- Music
+- Loading screens
+
+### Lua scripting
+
+You can add your game logic by adding `data/scripts/main.lua`. In your Lua script, you would define listeners, which will be invoked by the game. A basic example can be found in the [generous-rebels](https://github.com/ja2-stracciatella/ja2-stracciatella/blob/master/assets/mods/generous-rebels/data/scripts/main.lua) mod.
+
+This is still a work-in-progress. More documentations will be added later.
