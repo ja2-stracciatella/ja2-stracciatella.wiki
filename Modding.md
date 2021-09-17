@@ -25,6 +25,6 @@ For details, look at the [externalized](https://github.com/ja2-stracciatella/ja2
 
 ### Lua scripting
 
-You can add your game logic by adding `data/scripts/main.lua`. In your Lua script, you would define listeners, which will be invoked by the game. A basic example can be found in the [generous-rebels](https://github.com/ja2-stracciatella/ja2-stracciatella/blob/master/assets/mods/generous-rebels/data/scripts/main.lua) mod.
+You can add scripting by adding `data/scripts/main.lua` in your mod directory. In your Lua scripts, you would define listeners, which will be invoked by the game. A basic example can be found in the [generous-rebels](https://github.com/ja2-stracciatella/ja2-stracciatella/blob/master/assets/mods/generous-rebels/data/scripts/main.lua) mod.
 
 This is still a work-in-progress. More documentations will be added later. For now, look at [FunctionLibrary.h](https://github.com/ja2-stracciatella/ja2-stracciatella/blob/master/src/externalized/scripting/FunctionsLibrary.h) to get a sense of what's available.
