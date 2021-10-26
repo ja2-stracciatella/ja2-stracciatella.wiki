@@ -1,6 +1,6 @@
-## Project status
+## Project link
 
-**Started**: https://github.com/ja2-stracciatella/ja2-stracciatella/tree/mod-pack
+https://github.com/ja2-stracciatella/ja2-stracciatella-modpacks
 
 ## Description
 
